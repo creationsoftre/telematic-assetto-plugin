@@ -1,0 +1,10 @@
+{
+  "version": "v0.1.0-rc.3",
+  "revision": "fbe5dde29e06457bc839c3168b6bc117d08ad195",
+  "target": "net8.0",
+  "assettoServer": "0.0.54",
+  "assettoServerRevision": "51737e2c2ee892bc7800df479517eaaf38a828fc",
+  "unsigned": true,
+  "dependencies": "Host-supplied dependencies; no additional plugin package references",
+  "createdUtc": "2026-11-14T11:17:50.9561762Z"
+}
